@@ -12,12 +12,8 @@ spec:
       labels:
         app: portfolio
     spec:
-      containers:
-        - name: portfolio
-          image: deepakcyadav822/portfolio:latest
-          ports:
-            - containerPort: 80
+      
 
 
-            //dscfcvkfshbvhf
-
+       gti bta
+git 
